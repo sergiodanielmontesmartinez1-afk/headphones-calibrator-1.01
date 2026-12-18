@@ -1,0 +1,11 @@
+COMO SUBIR ESTOS ARCHIVOS A GITHUB (todos estan en una sola carpeta, sin subcarpetas)
+
+1. En tu repositorio nuevo: Add file > Upload files.
+2. Abre esta carpeta, selecciona TODOS los archivos (Ctrl+A) y arrastralos a la pagina
+   (o usa "choose your files" y selecciona todos). Excepto build.yml: ese va aparte (paso 4).
+3. Pulsa "Commit changes". Revisa que se vean todos los archivos .cpp, .h, .txt y .md.
+4. Pestana "Actions" > "set up a workflow yourself". Borra el texto de ejemplo,
+   pega el contenido de build.yml, y pulsa "Commit changes".
+   (Si ya aparece "Compilar VST3" en Actions, solo pulsa Run workflow.)
+5. Cuando termine con una palomita verde, entra a la ejecucion y descarga el archivo
+   de la seccion "Artifacts". Dentro esta la carpeta .vst3.

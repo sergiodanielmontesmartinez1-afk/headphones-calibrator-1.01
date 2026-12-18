@@ -1,0 +1,3 @@
+Perfil DT 990 Pro X: medicion y ajuste (objetivo Harman) de oratory1990.
+Distribuido por el proyecto OPRA (https://github.com/opra-project/OPRA)
+bajo licencia CC BY-SA 4.0. Solo se convirtio al formato ParametricEQ.
